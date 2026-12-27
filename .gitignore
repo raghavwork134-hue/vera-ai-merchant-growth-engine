@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Generated files
+expanded/
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Challenge submission and evaluation material
+submission.jsonl
+judge_simulator.py
+challenge-brief.md
+challenge-testing-brief.md
+engagement-design.md
+engagement-research.md
+scripts_generate_submission.py
+
+# Generated and local files
+expanded/
+
+
+# Challenge-provided data and examples
+dataset/
+examples/
