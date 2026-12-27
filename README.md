@@ -1,4 +1,4 @@
-# VERA AI — magicpin Challenge Bot
+# VERA AI — Merchant Growth Engine
 
 A FastAPI implementation of the VERA merchant-growth message engine. The first version prioritizes deterministic decisions, context-grounded composition, customer consent checks, scoped suppression and reply handling. OpenRouter is optional and disabled by default.
 
